@@ -1,6 +1,6 @@
 # 家系図アプリ
 
-Python標準のTkinterで動作する、家族情報の登録・保存とPlantUML出力を行うデスクトップアプリです。
+（PC VSCode¥FamilyTree)Python標準のTkinterで動作する、家族情報の登録・保存とPlantUML出力を行うデスクトップアプリです。
 
 ## 起動方法
 
